@@ -1,1 +1,5 @@
-init
+## Switches
+
+## Sensors
+
+## Cards
